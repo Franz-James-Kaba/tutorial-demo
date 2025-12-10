@@ -7,7 +7,7 @@ public class OriginalGoat extends Animal {
 
     @Override
     public void isCow(){
-        System.out.println("This is a cow and it is not as beautiful");
+        System.out.println("This is a cow and it is not as beautiful period");
     }
 
 }
